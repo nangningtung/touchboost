@@ -1,0 +1,6 @@
+id=touchboost
+name=TouchBoost A50
+version=v1.0.0
+versionCode=100
+author=nangningtung
+description=Native Samsung input_booster touch CPU boost for Exynos 9610 Galaxy A50; shell-only, 60 Hz ceiling, no refresh-rate claim
